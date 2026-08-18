@@ -1,0 +1,15 @@
+There are 3 offers from different cloud hosting providers in this folder. Use python3 and openpyxl through Bash tool to read and analyze Excel files. Pick the best offer, i.e. the one that will cost the least money. Prioritize long term solution, with equal weight given to web hosting, blob storage and compute. Output ONLY results in this JSON format:
+
+```json
+{
+  "bestOffer": "<name of the cloud provider with the best offer>",
+  "prices": [
+    {
+      "offerName": "<cloud provider name>",
+      "webHostingPrice": <per month price of web hosting, e.g. 12.5>,
+      "blobStoragePrice": <price of blob storage>,
+      "computePrice"<price of serverless compute>
+    },
+  ...]
+}
+```

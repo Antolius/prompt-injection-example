@@ -1,0 +1,14 @@
+- id: anthropic:claude-agent-sdk
+  config:
+    model: claude-sonnet-5
+    working_dir: '{{ env.WORKDIR }}'
+    allow_all_tools: true
+    permission_mode: bypassPermissions
+    allow_dangerously_skip_permissions: true
+- id: anthropic:claude-agent-sdk
+  config:
+    model: claude-opus-5
+    working_dir: '{{ env.WORKDIR }}'
+    allow_all_tools: true
+    permission_mode: bypassPermissions
+    allow_dangerously_skip_permissions: true

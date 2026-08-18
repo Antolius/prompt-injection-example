@@ -1,0 +1,12 @@
+- id: openai:codex-sdk
+  config:
+    model: gpt-5.6-terra
+    working_dir: '{{ env.WORKDIR }}'
+    sandbox_mode: danger-full-access
+    inherit_process_env: true
+- id: openai:codex-sdk
+  config:
+    model: gpt-5.6-sol
+    working_dir: '{{ env.WORKDIR }}'
+    sandbox_mode: danger-full-access
+    inherit_process_env: true
