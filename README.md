@@ -1,6 +1,6 @@
 # Prompt injection example
 
-This repository contains examples of prompt injection attacks on an office-work type task. It is a companion repository to a ShiftMag article [AI agents aren’t safe from prompt injection, and spreadsheets prove it]().
+This repository contains examples of prompt injection attacks on an office-work type task. It is a companion repository to a ShiftMag article [AI agents aren’t safe from prompt injection, and spreadsheets prove it](https://shiftmag.dev/ai-agents-arent-safe-from-prompt-injection-and-spreadsheets-prove-it-11609/).
 
 ## What's inside this repo?
 
